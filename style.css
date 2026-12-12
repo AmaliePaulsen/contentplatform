@@ -18,6 +18,15 @@
     font-display: swap;
 }
 
+@font-face {
+
+    font-family: "Gotham Light";
+    src: url("font/Gotham Light.otf") format("opentype");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
 /* GRUNDLÆGGENDE INDSTILLINGER */
 
 * {
@@ -57,17 +66,17 @@ body {
 /* Logo */
 
 .logo {
-    margin-bottom: 15px;
+    margin-bottom: 50px;
 }
 
 .logo img {
     width: 150px;
     display: block;
-    margin-bottom: 15px;
 }
 
 .logo span {
     font-size: 10px;
+    margin-bottom: 3000px;
 }
 
 
@@ -153,8 +162,11 @@ body {
 }
 
 .page-header p {
+    font-family: "Gotham Light", sans-serif;
     font-size: 13px;
+    font-weight: 300;
     margin: 0;
+
 }
 
 
