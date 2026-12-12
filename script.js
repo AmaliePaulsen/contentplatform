@@ -1,6 +1,4 @@
-/* ----------------------------------
-   1. FIND ELEMENTERNE I HTML
----------------------------------- */
+/* FIND ELEMENTERNE I HTML */
 
 // Finder modalvinduet
 const modal = document.getElementById("filterModal");
@@ -29,9 +27,7 @@ let activeFilters = {
 };
 
 
-/* ----------------------------------
-   2. FILTERMULIGHEDER
----------------------------------- */
+/* FILTERMULIGHEDER */
 
 // Her bestemmes mulighederne i hvert filter
 
@@ -71,9 +67,7 @@ const filters = {
 };
 
 
-/* ----------------------------------
-   3. ÅBN MODALVINDUE
----------------------------------- */
+/* ÅBN MODALVINDUE */
 
 // Åbner det rigtige filter, når man klikker på en knap
 
@@ -127,9 +121,7 @@ filterButtons.forEach(button => {
 });
 
 
-/* ----------------------------------
-   4. FILTRÉR IDÉKORT
----------------------------------- */
+/* FILTRÉR IDÉKORT */
 
 // Sammenligner de valgte filtre med idékortets oplysninger
 
@@ -161,9 +153,7 @@ function applyFilters() {
 }
 
 
-/* ----------------------------------
-   5. NULSTIL FILTRE
----------------------------------- */
+/* NULSTIL FILTRE */
 
 // Sætter alle filtre tilbage til standard
 
@@ -180,9 +170,7 @@ function resetFilters() {
 }
 
 
-/* ----------------------------------
-   6. LUK MODALVINDUE
----------------------------------- */
+/* LUK MODALVINDUE */
 
 // Lukker modalvinduet med luk-knappen
 
