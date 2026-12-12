@@ -200,14 +200,3 @@ modal.addEventListener("click", event => {
     }
 
 });
-
-
-// Lukker modalvinduet med Escape
-
-document.addEventListener("keydown", event => {
-
-    if (event.key === "Escape") {
-        modal.classList.remove("active");
-    }
-
-});
