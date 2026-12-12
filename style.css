@@ -57,13 +57,13 @@ body {
 /* Logo */
 
 .logo {
-    margin-bottom: 60px;
+    margin-bottom: 15px;
 }
 
 .logo img {
     width: 150px;
     display: block;
-    margin-bottom: 25px;
+    margin-bottom: 15px;
 }
 
 .logo span {
