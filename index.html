@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HOP – Salling Content Platform</title>
+
+    <!-- Forbinder HTML med CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="hop-layout">
+
+        <!-- VENSTRE NAVIGATION -->
+        <aside class="sidebar">
+
+            <!-- Salling-logo -->
+            <div class="logo">
+                <img src="images/salling-logo.png" alt="Salling logo">
+                <span>CONTENTPLATFORM</span>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="navigation">
+
+                <a href="#" class="nav-link">
+                    <img src="images/home-ikon.png" alt="">
+                    Forside
+                </a>
+
+                <a href="#" class="nav-link">
+                    <img src="images/layers-ikon.png" alt="">
+                    Strategi & guidelines
+                </a>
+
+                <a href="#" class="nav-link">
+                    <img src="images/calendar-ikon.png" alt="">
+                    Årshjul
+                </a>
+
+                <a href="#" class="nav-link active">
+                    <img src="images/bulb-ikon.png" alt="">
+                    Idébank
+                </a>
+
+                <a href="#" class="nav-link">
+                    <img src="images/chart-ikon.png" alt="">
+                    Contentkalender
+                </a>
+
+            </nav>
+
+            <!-- Brugerprofil nederst -->
+            <div class="user">
+                <strong>Amalie Paulsen ⌄</strong>
+                <span>Contentansvarlig</span>
+            </div>
+
+        </aside>
+
+
+        <!-- HOVEDINDHOLD -->
+        <main class="main-content">
+
+            <!-- Overskrift og opret-knap -->
+            <header class="page-header">
+
+                <div>
+                    <h1>Idébank</h1>
+                    <p>Fang inspiration. Udvikl idéer. Skab relevant indhold.</p>
+                </div>
+
+                <button class="black-button">
+                    + Tilføj idé
+                </button>
+
+            </header>
+
+
+            <!-- FILTERKNAPPER -->
+            <div class="filters">
+
+                <button class="filter-button" data-filter="profile">
+                    Alle profiler <span>⌄</span>
+                </button>
+
+                <button class="filter-button" data-filter="format">
+                    Alle formater <span>⌄</span>
+                </button>
+
+                <button class="filter-button" data-filter="concept">
+                    Koncept <span>⌄</span>
+                </button>
+
+                <button class="filter-button">
+                    Nulstil filtre
+                </button>
+
+            </div>
+
+
+            <!-- IDÉKORT -->
+            <section class="idea-grid">
+
+                <article class="idea-card"
+                    data-profile="kultorvet"
+                    data-format="carousel"
+                    data-concept="single">
+
+                    <img
+                        src="images/kultorvet-cravings.jpg"
+                        alt="Salling Kultorvet">
+
+                    <h2>Kultorvet Cravings</h2>
+
+                    <p>Salling Kultorvet · Carousel</p>
+
+                    <strong>Sortiment</strong>
+
+                    <div class="idea-buttons">
+
+                        <button class="white-button">
+                            Se detaljer
+                        </button>
+
+                        <button class="white-button">
+                            Opret opslag ud fra idé
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+        </main>
+
+
+        <!-- MODALVINDUE TIL FILTRE -->
+        <div class="modal" id="filterModal">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h2 id="modalTitle">Filtrér idéer</h2>
+
+                    <button class="close-button" id="closeModal">
+                        Luk
+                    </button>
+
+                </div>
+
+                <!-- Her indsætter JavaScript filtermulighederne -->
+                <div id="modalOptions" class="modal-options"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Forbinder HTML med JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

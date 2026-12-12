@@ -1,0 +1,405 @@
+/* ----------------------------------
+   1. GRUNDLÆGGENDE INDSTILLINGER
+---------------------------------- */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #FFFFFF;
+    color: #000000;
+    font-family: "Gotham Bold", sans-serif;
+}
+
+
+/* ----------------------------------
+   2. HOVEDLAYOUT
+---------------------------------- */
+
+.hop-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+/* ----------------------------------
+   3. VENSTRE NAVIGATION
+---------------------------------- */
+
+.sidebar {
+    width: 220px;
+    min-height: 100vh;
+    padding: 30px 16px;
+
+    display: flex;
+    flex-direction: column;
+
+    border: 1px solid #D2CEC7;
+}
+
+
+/* Logo */
+
+.logo {
+    margin-bottom: 60px;
+}
+
+.logo img {
+    width: 150px;
+    display: block;
+    margin-bottom: 25px;
+}
+
+.logo span {
+    font-size: 10px;
+}
+
+
+/* Navigation */
+
+.navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    padding: 14px 12px;
+    border-radius: 10px;
+
+    color: #000000;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.nav-link img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+/* Aktiv side */
+
+.nav-link.active {
+    background: #000000;
+    color: #FFFFFF;
+}
+
+/* Gør ikonet hvidt på den aktive side */
+
+.nav-link.active img {
+    filter: brightness(0) invert(1);
+}
+
+
+/* Brugerprofil */
+
+.user {
+    margin-top: auto;
+    padding-top: 40px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    font-size: 12px;
+}
+
+
+/* ----------------------------------
+   4. HOVEDINDHOLD
+---------------------------------- */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 40px 32px;
+}
+
+
+/* Overskrift */
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    margin-bottom: 35px;
+    gap: 20px;
+}
+
+.page-header h1 {
+    font-family: "Gotham Condensed Black", sans-serif;
+    font-size: 36px;
+    margin: 0 0 8px;
+}
+
+.page-header p {
+    font-size: 13px;
+    margin: 0;
+}
+
+
+/* ----------------------------------
+   5. KNAPPER
+---------------------------------- */
+
+/* Fælles knapindstillinger */
+
+button {
+    font-family: "Gotham Bold", sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+
+/* Sort knap */
+
+.black-button {
+    background: #000000;
+    color: #FFFFFF;
+
+    border: 1px solid #000000;
+    border-radius: 10px;
+
+    padding: 14px 20px;
+}
+
+.black-button:hover {
+    background: #333333;
+}
+
+
+/* Hvid knap med stroke */
+
+.white-button {
+    background: #FFFFFF;
+    color: #000000;
+
+    border: 1px solid #D2CEC7;
+    border-radius: 9px;
+
+    padding: 13px 18px;
+}
+
+.white-button:hover {
+    background: #F6F3EE;
+}
+
+
+/* Filterknapper */
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+
+    margin-bottom: 20px;
+}
+
+.filter-button {
+    background: #FFFFFF;
+    color: #000000;
+
+    border: 1px solid #D2CEC7;
+    border-radius: 30px;
+
+    padding: 13px 19px;
+}
+
+.filter-button span {
+    margin-left: 8px;
+}
+
+.filter-button:hover {
+    background: #F6F3EE;
+}
+
+
+/* ----------------------------------
+   6. IDÉKORT
+---------------------------------- */
+
+.idea-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 385px));
+    gap: 20px;
+}
+
+.idea-card {
+    background: #FFFFFF;
+
+    border: 1px solid #D2CEC7;
+    border-radius: 13px;
+
+    padding: 16px;
+}
+
+.idea-card img {
+    width: 100%;
+    height: 108px;
+
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+.idea-card h2 {
+    font-family: "Gotham Condensed Black", sans-serif;
+    font-size: 23px;
+
+    margin: 15px 0;
+}
+
+.idea-card p {
+    font-size: 11px;
+    margin-bottom: 10px;
+}
+
+.idea-card strong {
+    font-size: 11px;
+}
+
+.idea-buttons {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+
+/* ----------------------------------
+   7. MODALVINDUE
+---------------------------------- */
+
+.modal {
+    display: none;
+
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.25);
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    z-index: 1000;
+}
+
+/* Viser modalvinduet */
+
+.modal.active {
+    display: flex;
+}
+
+
+/* Modalens indhold */
+
+.modal-content {
+    width: 100%;
+    max-width: 900px;
+
+    max-height: 90vh;
+    overflow-y: auto;
+
+    padding: 25px;
+
+    background: #FFFFFF;
+
+    border: 1px solid #D2CEC7;
+    border-radius: 16px;
+}
+
+
+/* Modaloverskrift og luk-knap */
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 20px;
+}
+
+.modal-header h2 {
+    font-family: "Gotham Condensed Black", sans-serif;
+    font-size: 36px;
+    margin: 0;
+}
+
+
+/* Luk-knap */
+
+.close-button {
+    background: #FFFFFF;
+    color: #000000;
+
+    border: 1px solid #D2CEC7;
+    border-radius: 12px;
+
+    padding: 20px 35px;
+    font-size: 22px;
+}
+
+
+/* Filtermuligheder i modalvinduet */
+
+.modal-options {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.modal-option {
+    width: 100%;
+
+    background: #F6F3EE;
+    color: #000000;
+
+    border: none;
+    border-radius: 15px;
+
+    padding: 25px 35px;
+
+    text-align: left;
+    font-size: 20px;
+}
+
+.modal-option:hover {
+    background: #EDE8E0;
+}
+
+
+/* ----------------------------------
+   8. MOBILVISNING
+---------------------------------- */
+
+@media (max-width: 750px) {
+
+    .sidebar {
+        width: 165px;
+        padding: 20px 10px;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+
+    .page-header {
+        flex-direction: column;
+    }
+
+    .idea-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .idea-buttons {
+        flex-wrap: wrap;
+    }
+
+}
