@@ -72,7 +72,6 @@ const filters = {
 // Åbner det rigtige filter, når man klikker på en knap
 
 filterButtons.forEach(button => {
-
     button.addEventListener("click", () => {
 
         const filterType = button.dataset.filter;
@@ -91,11 +90,8 @@ filterButtons.forEach(button => {
 
         // Opret de nye filtermuligheder
         filters[filterType].options.forEach(option => {
-
             const newButton = document.createElement("button");
-
             newButton.classList.add("modal-option");
-
             newButton.textContent = option[1];
 
             // Når man vælger en mulighed
