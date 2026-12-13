@@ -101,10 +101,20 @@ filterButtons.forEach(button => {
             // Når man vælger en mulighed
             newButton.addEventListener("click", () => {
 
+                // Gemmer det valgte filter
                 activeFilters[filterType] = option[0];
 
+                // Opdaterer teksten på filterknappen
+                const filterButton = document.querySelector(
+                    `.filter-button[data-filter="${filterType}"]`
+                );
+
+                filterButton.querySelector(".filter-label").textContent = option[1];
+
+                // Udfører filtreringen
                 applyFilters();
 
+                // Lukker modalvinduet
                 modal.classList.remove("active");
 
             });
@@ -159,12 +169,22 @@ function applyFilters() {
 
 function resetFilters() {
 
+    // Nulstiller alle valgte filtre
     activeFilters = {
         profile: "all",
         format: "all",
         concept: "all"
     };
 
+    // Gendanner filterknappernes oprindelige tekster
+    document.querySelectorAll(".filter-button[data-filter]").forEach(button => {
+
+        button.querySelector(".filter-label").textContent =
+            button.dataset.defaultLabel;
+
+    });
+
+    // Viser alle idékort igen
     applyFilters();
 
 }
